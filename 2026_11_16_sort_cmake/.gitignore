@@ -1,0 +1,15 @@
+/lib/
+/build_ninja/
+/build_vs/
+/build/
+
+
+
+
+/out/
+.vs/
+.vscode/
+.idea/
+*.user
+
+
